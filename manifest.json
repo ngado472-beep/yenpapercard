@@ -1,0 +1,16 @@
+{
+  "name": "YÊN Paper & Card — Event Ecosystem",
+  "short_name": "YÊN Card",
+  "description": "Nền tảng thiệp mời điện tử và quản lý sự kiện All-in-One.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF9F5",
+  "theme_color": "#6F8273",
+  "icons": [
+    {
+      "src": "/icons/yen-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

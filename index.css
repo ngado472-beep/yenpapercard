@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --yen-cream: #FBF9F5;
+    --yen-beige: #F3EDE3;
+    --yen-sage: #6F8273;
+    --yen-sage-dark: #4F6153;
+    --yen-sage-soft: #E6EDE7;
+    --yen-blush: #EED6D3;
+    --yen-blush-deep: #C78A88;
+    --yen-ink: #2D332E;
+    --yen-muted: #656E66;
+  }
+
+  body {
+    font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--yen-cream);
+    color: var(--yen-ink);
+  }
+}
+
+.font-serif-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.paper-grain {
+  background-image: radial-gradient(rgba(111, 130, 115, 0.06) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+.card-shadow {
+  box-shadow: 0 18px 45px -18px rgba(45, 51, 46, 0.14), 0 4px 14px -4px rgba(111, 130, 115, 0.08);
+}
